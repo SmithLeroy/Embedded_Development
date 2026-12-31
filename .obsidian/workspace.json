@@ -29,7 +29,10 @@
               "state": {
                 "file": "ESP32S3/驱动/LVGL框架移植.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "LVGL框架移植"
